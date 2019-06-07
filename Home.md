@@ -1,0 +1,3 @@
+Welcome to the OpenSourceLabs wiki!
+
+I not sure what kind of project I would like to work on, but I am leaning towards making a phone application or working with cpp. I have no experience in creating phone apps but I have always been interested in making one. My project could possibly be a game. I have a pretty good understanding of cpp from data structures so I would only need to study the project code. OpenRCT2 is a cool project that uses cpp and I used to play this game when I was a kid. It would be cool to be able to add my own features to this game.
